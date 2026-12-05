@@ -1,0 +1,30 @@
+{
+  "name": "_blog_",
+  "version": "1.0.0",
+  "scripts": {
+    "docs:dev": "vuepress dev docs --port 8080",
+    "docs:build": "vuepress build docs",
+    "svgo": "vuepress svgo docs"
+  },
+  "description": "blanketsin blog of original scene scripts and sequences",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tmtwngm/vuepress.git"
+  },
+  "author": "E Aguirre Jr",
+  "license": "GPL-3.0-or-later",
+    "devDependencies": {
+    "vuepress": "^1.9.10"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tmtwngm/vuepress/issues"
+  },
+  "homepage": "https://github.com/tmtwngm/vuepress#readme",
+  "dependencies": {
+    "@goy/vuepress-plugin-svg-icons": "4.2.3",
+    "@vuepress/plugin-blog": "^1.9.4"
+  }
+}
