@@ -14,7 +14,7 @@
         </div>
         <div>
           <img
-            :src="`/images/${post.frontmatter.img}`"
+            :src="$withBase(`/images/${post.frontmatter.img}`)"
             :alt="post.frontmatter.alt || 'Post Picture'"
           />
         </div>
