@@ -1,6 +1,6 @@
 <template>
-    <div>
-
+    <div class="theme-default-content">
+        <Content />
     </div>
 </template>
 
