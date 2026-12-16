@@ -1,6 +1,6 @@
 <template>
     <div class="theme-default-content">
-      <Content />>
+      <Content />
 </template>
 
 <script>
