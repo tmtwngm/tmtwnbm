@@ -26,9 +26,9 @@ module.exports = {
           {
             text: 'By Topic',
             items: [
-              { text: 'LeetCode', link: '/topics/LeetCode/' },
-              { text: 'Node.js', link: '/topics/Node.js/' },
-              { text: 'VuePress', link: '/topics/VuePress/' },
+              { text: 'Storyboard', link: '/topics/StoryBoard/' },
+              { text: 'Pinhole', link: '/topics/PinHole/' },
+              { text: 'Filmscript', link: '/topics/FilmScript/' },
             ],
           },
         ],
