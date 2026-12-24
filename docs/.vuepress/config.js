@@ -1,6 +1,5 @@
-const isProduction = process.env.NODE_ENV === 'production'
 module.exports = {
-  base: isProduction ? '/tmtwnbm/' : '/',  
+  base: '/',
   theme: require.resolve('./theme'),
     title: 'tmtwnbm',
     description: 'Screenwriting blog',
